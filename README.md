@@ -7,7 +7,7 @@ InertiaCompare renders two stacked images — a "before" and an "after" — with
 The component has no external dependencies and is implemented as a single self-contained HTML file, making it easy to drop into any project or use as a standalone demo.
 
 ## Preview
-
+![](img.png)
 ## Features
 
 - Before/after image comparison with a draggable divider
